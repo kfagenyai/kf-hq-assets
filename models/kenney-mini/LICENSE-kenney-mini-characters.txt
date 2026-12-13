@@ -1,0 +1,31 @@
+	
+
+	Mini Characters (1.0)
+
+	Created/distributed by Kenney (www.kenney.nl)
+	Creation date: 17-07-2024 11:31
+	
+			------------------------------
+
+	License: (Creative Commons Zero, CC0)
+	http://creativecommons.org/publicdomain/zero/1.0/
+
+	You can use this content for personal, educational, and commercial purposes.
+
+	Support by crediting 'Kenney' or 'www.kenney.nl' (this is not a requirement)
+
+			------------------------------
+
+	• Website : www.kenney.nl
+	• Donate  : www.kenney.nl/donate
+
+	• Patreon : patreon.com/kenney
+	
+	Follow on social media for updates:
+
+	• Twitter:   twitter.com/KenneyNL
+	• Instagram: instagram.com/kenney_nl
+	• Mastodon:  mastodon.gamedev.place/@kenney
+Source: Kenney "Mini Characters" 1.0 (kenney.nl), GLB format. Trimmed for KF HQ (13 Dec 2026): ten of the twelve
+characters, and only the idle, walk, sprint, jump, fall, sit, pick-up, emote-yes, emote-no and interact-right animations.
+KF HQ recolours them at run time to match each AI colleague's art on the KF platform (assets/img/hq_workers).

@@ -1,0 +1,5 @@
+Ultimate Animated Animal Pack — by Quaternius (https://quaternius.com/packs/ultimateanimatedanimals.html)
+License: CC0 1.0 Universal (public domain). https://creativecommons.org/publicdomain/zero/1.0/
+Files: ShibaInu.glb (the "Puppy" pet), Fox.glb (the "Fox" pet) (GLB exports as published at github.com/trebeljahr/quaternius-showcase, public/glb/animals_pack).
+Credit (not required): Quaternius.
+Trimmed for KF HQ: only the Idle, Idle_2, Walk and Gallop animations are kept (scratch tool glbstrip.py, 13 Dec 2026).
